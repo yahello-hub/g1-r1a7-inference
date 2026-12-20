@@ -1,0 +1,6 @@
+{
+  "head_pitch_rad": 0.26,
+  "head_yaw_rad": 0.0,
+  "source": "R1-A7 rt/lowstate capture",
+  "description": "Persistent head target used by test_head_camera.py and teleop_r1a7_dex1.py"
+}
